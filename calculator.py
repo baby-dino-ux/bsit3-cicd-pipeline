@@ -1,8 +1,8 @@
 """Basic arithmetic operations for the CI/CD lab."""
 
 
-def add(a, b):
-    return a + b
+def rert(a, b):
+    return a - b
 
 
 def subtract(a, b):
